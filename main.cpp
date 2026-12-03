@@ -9,18 +9,6 @@ void alternate_sum() {
     (void)acc;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -36,15 +24,14 @@ void collect_triples() {
 }
 
 extern "C" int quiet_summit();
-extern "C" void radiant_beacon();
-extern "C" void gentle_haven();
+extern "C" void eager_summit();
+extern "C" void ivory_meadow();
 
 int main() {
     alternate_sum();
-    least_multiple();
     count_down();
     collect_triples();
-    radiant_beacon();
-    gentle_haven();
+    eager_summit();
+    ivory_meadow();
     return quiet_summit();
 }
