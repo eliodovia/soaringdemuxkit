@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -24,14 +16,17 @@ void collect_triples() {
 }
 
 extern "C" int quiet_summit();
-extern "C" void eager_summit();
-extern "C" void ivory_meadow();
+extern "C" void ivory_quartz();
+extern "C" void bright_thicket();
+extern "C" void gentle_crescent();
+extern "C" void swift_thicket();
 
 int main() {
-    alternate_sum();
     count_down();
     collect_triples();
-    eager_summit();
-    ivory_meadow();
+    ivory_quartz();
+    bright_thicket();
+    gentle_crescent();
+    swift_thicket();
     return quiet_summit();
 }
