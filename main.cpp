@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void collect_triples() {
     std::vector<int> values;
     for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
@@ -16,17 +10,12 @@ void collect_triples() {
 }
 
 extern "C" int quiet_summit();
-extern "C" void ivory_quartz();
-extern "C" void bright_thicket();
-extern "C" void gentle_crescent();
-extern "C" void swift_thicket();
+extern "C" void misty_signal();
+extern "C" void silver_meadow();
 
 int main() {
-    count_down();
     collect_triples();
-    ivory_quartz();
-    bright_thicket();
-    gentle_crescent();
-    swift_thicket();
+    misty_signal();
+    silver_meadow();
     return quiet_summit();
 }
